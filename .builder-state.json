@@ -1,6 +1,6 @@
 {
-  "phase": "scaffold_cloned",
-  "updated_at": "2026-06-28T07:34:56.908023+00:00",
+  "phase": "github_push_started",
+  "updated_at": "2026-06-28T07:57:38.587596+00:00",
   "slug": "ami-creative-cart",
   "type": "shop",
   "package": "amidist.artgoods.reserve",
@@ -12,6 +12,15 @@
   "domain": "https://nightshake.click",
   "company": "A M I DISTRIBUTION LTD",
   "repo_url": "https://github.com/ArtCode379/ami-creative-cart",
-  "quality_status": "not_run",
-  "build_status": "not_run"
+  "quality_status": "passed",
+  "build_status": "passed",
+  "icon_primary": "#B85C38",
+  "icon_status": "imagegen_session_extract",
+  "icon_error": "generate-icon.sh exited 1",
+  "quality_attempt": 2,
+  "quality_errors": 0,
+  "quality_result_file": "/tmp/ami-creative-cart/quality-result.txt",
+  "build_exit_code": 0,
+  "build_result_file": "/tmp/ami-creative-cart/build-result.txt",
+  "build_attempt": 1
 }

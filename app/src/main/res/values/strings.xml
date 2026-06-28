@@ -5,7 +5,7 @@
     <string name="skqkt_price">£%1$.2f</string>
 
     <!-- top bar titles -->
-    <string name="skqkt_top_bar_home_title">Home/App Title</string>
+    <string name="skqkt_top_bar_home_title">Ami Creative Cart</string>
     <string name="skqkt_top_bar_cart_title">Cart</string>
     <string name="skqkt_top_bar_checkout_title">Checkout</string>
     <string name="skqkt_top_bar_orders_title">Orders</string>
@@ -19,27 +19,35 @@
     <string name="skqkt_bottom_bar_nav_item_settings_title">Settings</string>
 
     <!-- onboarding screen -->
-    <string name="skqkt_page_1_title">Strategic Planning</string>
-    <string name="skqkt_page_2_title">Operational Excellence</string>
-    <string name="skqkt_page_3_title">Change Management</string>
-    <string name="skqkt_page_1_description">Comprehensive strategic analysis and planning that aligns your business objectives with market opportunities and organizational capabilities.</string>
-    <string name="skqkt_page_2_description">Process optimization and operational improvement strategies that enhance efficiency, reduce costs, and drive sustainable performance.</string>
-    <string name="skqkt_page_3_description">Expert guidance through organizational transformation</string>
+    <string name="skqkt_page_1_title">Choose materials by technique</string>
+    <string name="skqkt_page_2_title">Reserve studio supplies fast</string>
+    <string name="skqkt_page_3_title">Collect your order within 24 hours</string>
+    <string name="skqkt_page_1_description">Browse paints, brushes, paper, markers, canvases, craft kits, and decor grouped for real creative workflows.</string>
+    <string name="skqkt_page_2_description">Add trusted art goods to your cart, check the total, and send a reservation request in a few taps.</string>
+    <string name="skqkt_page_3_description">After confirmation, your reservation number and order details stay available in purchase history.</string>
     <string name="skqkt_next_button_title">Next</string>
     <string name="skqkt_start_button_title">Start</string>
     <string name="skqkt_skip_button_title">Skip</string>
 
     <!-- home/products screen   -->
     <string name="skqkt_products_state_empty_primary_text">No products available</string>
+    <string name="skqkt_category_all">All</string>
+    <string name="skqkt_category_paints">Paints</string>
+    <string name="skqkt_category_brushes">Brushes</string>
+    <string name="skqkt_category_canvas">Canvas &amp; Paper</string>
+    <string name="skqkt_category_drawing">Drawing Tools</string>
+    <string name="skqkt_category_crafts">Craft Kits</string>
+    <string name="skqkt_category_decor">Decor</string>
 
     <!-- product details screen   -->
     <string name="skqkt_product_details_state_empty_primary_text">No information available for this product</string>
     <string name="skqkt_product_image_description">Product image</string>
     <string name="skqkt_button_add_to_cart_label">Add to Cart</string>
+    <string name="skqkt_added_to_cart">✓ Added to cart</string>
 
     <!-- cart screen -->
     <string name="skqkt_cart_state_empty_primary_text">Nothing in your cart yet</string>
-    <string name="skqkt_button_place_order_label">Place Order • £%1$.2f</string>
+    <string name="skqkt_button_place_order_label">Proceed to Checkout • £%1$.2f</string>
     <string name="skqkt_increase_quantity_icon_description">Increase quantity</string>
     <string name="skqkt_decrease_quantity_icon_description">Decrease quantity</string>
     <string name="skqkt_delete_item_icon_description">Delete item</string>
@@ -54,19 +62,20 @@
     <string name="skqkt_checkout_text_field_last_name">Last Name</string>
     <string name="skqkt_checkout_text_field_email">Email</string>
     <string name="skqkt_button_confirm_order_label">Confirm Order</string>
+    <string name="skqkt_checkout_hold_notice">Your reservation will be held in store for 24 hours after confirmation.</string>
 
     <!-- checkout dialog -->
     <string name="skqkt_checkout_dialog_title">Order Confirmed</string>
     <string name="skqkt_checkout_dialog_order_number">Order number: #%1$s</string>
-    <string name="skqkt_checkout_dialog_processing_message">Your order will be processed within 24 hours.</string>
+    <string name="skqkt_checkout_dialog_processing_message">Your order is reserved and waiting in store for 24 hours.</string>
 
     <!-- settings screen -->
     <string name="skqkt_settings_screen_company_label">Company</string>
     <string name="skqkt_settings_screen_version_label">Version</string>
     <string name="skqkt_settings_screen_customer_support_label">Customer Support</string>
-    <string name="skqkt_company_name">Company Name</string>
+    <string name="skqkt_company_name">A M I DISTRIBUTION LTD</string>
     <string name="skqkt_app_version">1.0.0</string>
-    <string name="skqkt_customer_support_link">https://website.org/</string>
+    <string name="skqkt_customer_support_link">https://nightshake.click</string>
 
     <!-- clear cart dialog -->
     <string name="skqkt_clear_cart_dialog_title">Clear cart?</string>

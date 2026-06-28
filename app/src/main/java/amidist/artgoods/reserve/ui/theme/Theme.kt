@@ -1,50 +1,47 @@
 package amidist.artgoods.reserve.ui.theme
 
-import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.graphics.Color
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
+    primary = AmiPrimaryDark,
+    onPrimary = Color(0xFF3B1406),
+    secondary = AmiAccentDark,
+    tertiary = AmiWarning,
+    background = Color(0xFF1B1715),
+    surface = Color(0xFF241F1C),
+    onBackground = Color(0xFFFFF2EA),
+    onSurface = Color(0xFFFFF2EA),
+    onSurfaceVariant = Color(0xFFD6C3B8),
+    outline = Color(0xFF6B5D55),
+    error = Color(0xFFFFB4AB),
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
+    primary = AmiPrimary,
+    onPrimary = AmiOnPrimary,
+    secondary = AmiAccent,
+    tertiary = AmiWarning,
+    background = AmiBackground,
+    surface = AmiSurface,
+    onBackground = AmiOnSurface,
+    onSurface = AmiOnSurface,
+    onSurfaceVariant = AmiMuted,
+    outline = AmiBorder,
+    error = Color(0xFFB3261E),
 )
 
 @Composable
 fun ProductAppSKQKTTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {
-        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
-            val context = LocalContext.current
-            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        }
-
         darkTheme -> DarkColorScheme
         else -> LightColorScheme
     }
