@@ -1,0 +1,17 @@
+{
+  "phase": "scaffold_cloned",
+  "updated_at": "2026-06-28T07:34:56.908023+00:00",
+  "slug": "ami-creative-cart",
+  "type": "shop",
+  "package": "amidist.artgoods.reserve",
+  "prefix": "SKQKT",
+  "app_name": "Ami Creative Cart",
+  "task_gid": "1215492264127525",
+  "task_name": "GB GW4 C50",
+  "asana_url": "https://app.asana.com/1/1208304498069546/project/1213586227413017/task/1215492264127525",
+  "domain": "https://nightshake.click",
+  "company": "A M I DISTRIBUTION LTD",
+  "repo_url": "https://github.com/ArtCode379/ami-creative-cart",
+  "quality_status": "not_run",
+  "build_status": "not_run"
+}
