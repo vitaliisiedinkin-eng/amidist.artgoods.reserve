@@ -71,7 +71,7 @@ fun SplashScreen(
         horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally,
     ) {
         Image(
-            painter = painterResource(R.drawable.skqkt_ic_launcher_foreground),
+            painter = painterResource(R.drawable.icon),
             contentDescription = null,
             modifier = Modifier
                 .size(116.dp)

@@ -1,0 +1,6 @@
+name=Ami Creative Cart
+bundle=amidist.artgoods.reserve
+organization=A M I DISTRIBUTION LTD
+alias=key
+pwd=dqdcTJGqu8TN@^gq
+key-pwd=cJ-yz27dNS-L[sst

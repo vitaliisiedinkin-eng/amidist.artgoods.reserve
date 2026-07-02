@@ -45,25 +45,6 @@ fun AppTopBar(
             )
         },
 
-        actions = {
-            if (isCartScreen) {
-                IconButton(
-                    onClick = { onClearCartIconClick() },
-                    enabled = isCartNotEmpty,
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.Delete,
-                        contentDescription = "Clear Cart",
-                        modifier = Modifier.size(24.dp),
-                        tint = if (isCartNotEmpty)
-                            MaterialTheme.colorScheme.onPrimary
-                        else
-                            MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.5f),
-                    )
-                }
-            }
-        },
-
         navigationIcon = {
             if (canNavigateBack) {
                 IconButton(onClick = onNavigateBack) {

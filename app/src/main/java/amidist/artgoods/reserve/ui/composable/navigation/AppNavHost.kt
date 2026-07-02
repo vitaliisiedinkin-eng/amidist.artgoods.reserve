@@ -14,6 +14,10 @@ import amidist.artgoods.reserve.ui.composable.screen.order.OrdersScreen
 import amidist.artgoods.reserve.ui.composable.screen.productdetails.ProductDetailsScreen
 import amidist.artgoods.reserve.ui.composable.screen.settings.SettingsScreen
 import amidist.artgoods.reserve.ui.composable.screen.splash.SplashScreen
+import androidx.activity.compose.LocalActivity
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.ui.platform.LocalView
+import androidx.core.view.WindowCompat
 
 @Composable
 fun AppNavHost(
@@ -64,6 +68,18 @@ fun AppNavHost(
         }
 
         composable<NavRoute.Home> {
+            val (window, view) = LocalActivity.current?.window to LocalView.current
+            DisposableEffect(Unit) {
+                val insetsController =
+                    WindowCompat.getInsetsController(window!!, view)
+
+                insetsController.isAppearanceLightStatusBars = false
+                insetsController.isAppearanceLightNavigationBars = false
+
+                onDispose {
+                }
+            }
+
             HomeScreen(
                 onNavigateToProductDetails = { id: Int ->
                     navController.navigate(

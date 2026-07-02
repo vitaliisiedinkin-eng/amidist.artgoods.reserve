@@ -55,16 +55,11 @@ private fun OrdersContent(
             LazyColumn(
                 modifier = modifier
                     .fillMaxSize()
-                    .background(MaterialTheme.colorScheme.background),
+                    .background(MaterialTheme.colorScheme.background)
+                    .padding(top = 16.dp),
                 contentPadding = PaddingValues(16.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                item {
-                    Text(
-                        text = "Purchase history",
-                        style = MaterialTheme.typography.headlineMedium,
-                    )
-                }
                 items(data, key = { it.orderNumber }) { order ->
                     OrderCard(order = order)
                 }

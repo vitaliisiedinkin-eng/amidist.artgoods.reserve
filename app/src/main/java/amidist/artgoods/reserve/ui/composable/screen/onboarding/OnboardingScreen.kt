@@ -132,7 +132,7 @@ fun OnboardingScreen(
                     painter = painterResource(content.imageRes),
                     contentDescription = null,
                     modifier = Modifier
-                        .size(132.dp)
+                        .size(320.dp)
                         .clip(RoundedCornerShape(22.dp)),
                     contentScale = ContentScale.Crop,
                 )

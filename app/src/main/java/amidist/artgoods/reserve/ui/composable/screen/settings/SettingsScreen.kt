@@ -24,6 +24,8 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import amidist.artgoods.reserve.R
+import amidist.artgoods.reserve.ui.theme.ProductAppSKQKTTheme
+import androidx.compose.ui.tooling.preview.Preview
 
 @Composable
 fun SettingsScreen(modifier: Modifier = Modifier) {
@@ -37,7 +39,6 @@ fun SettingsScreen(modifier: Modifier = Modifier) {
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        Text(text = "Settings", style = MaterialTheme.typography.headlineMedium)
         SettingsSection(title = "About") {
             SettingsRow(
                 label = stringResource(R.string.skqkt_settings_screen_company_label),
@@ -99,5 +100,13 @@ private fun SettingsRow(label: String, value: String) {
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun SettingsScreenPreview(){
+    ProductAppSKQKTTheme {
+        SettingsScreen()
     }
 }

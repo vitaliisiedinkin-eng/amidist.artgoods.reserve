@@ -116,34 +116,10 @@ private fun HomeContent(
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                item(span = { androidx.compose.foundation.lazy.grid.GridItemSpan(2) }) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                    ) {
-                        Column {
-                            Text(
-                                text = "Creative materials",
-                                style = MaterialTheme.typography.headlineMedium,
-                            )
-                            Text(
-                                text = "Reserve art goods for pickup within 24 hours",
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                        }
-                        IconButton(onClick = { selectedCategory = null }) {
-                            Icon(
-                                imageVector = Icons.Default.Search,
-                                contentDescription = "Show all products",
-                                tint = MaterialTheme.colorScheme.primary,
-                            )
-                        }
-                    }
-                }
 
                 item(span = { androidx.compose.foundation.lazy.grid.GridItemSpan(2) }) {
-                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.padding(top = 16.dp)) {
                         HorizontalPager(state = pagerState) { page ->
                             HeroProductCard(
                                 product = featured[page],
@@ -300,6 +276,7 @@ private fun ProductGridCard(product: Product, onClick: () -> Unit, onAddClick: (
                     style = MaterialTheme.typography.bodyMedium,
                     fontWeight = FontWeight.SemiBold,
                     maxLines = 2,
+                    minLines = 2,
                     overflow = TextOverflow.Ellipsis,
                 )
                 Text(
